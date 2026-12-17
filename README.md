@@ -1,4 +1,3 @@
-[project_readme (1).md](https://github.com/user-attachments/files/36517253/project_readme.1.md)
 # Model-Agnostic Watermark Removal & Evaluation Benchmark
 
 A benchmarking framework for evaluating the robustness of invisible AI image watermarks and cryptographic provenance metadata against traditional, frequency-domain, on-manifold, and diffusion-based removal attacks.
